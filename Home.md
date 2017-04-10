@@ -75,35 +75,41 @@ The *current grammar* was developed over a period of time with different people 
 
 The danger of using the *current grammar* as the starting basis for the developing the *new grammar* is that we get tied up in loops trying to untangle unintended contradictions inherent in the *current grammar*.
 
-An alternative approach be to start with a blank spate, and develop the *new grammar* for ADQL from the ground up.
+An alternative approach be to start with a blank slate, and develop the *new grammar* for ADQL from the ground up.
 
 Although this sounds like a lot of work, we can still make use the *current grammar* as a basis for adding rules by taking one rule at a time from the *current grammar* and adding it to the *new grammar*, along with a set of test queries that validates the rule.
 
-The advantage of this approach is that we can ensure that the *new grammar* is **always** machine readable and verifiable from the start.
+The advantage of this approach is that we can ensure that the *new grammar* is ***always*** machine readable and verifiable right from the start.
 
+## Collaborative development
 
+Starting with a clean slate and adding the rules one at a time also lends itself better to collaborative development.
 
+We can make use of the GitHub [pull request](https://help.github.com/articles/about-pull-requests/) mechanism for merging each new rule into the main specification as it is developed.
 
+If we start with a reference copy of the *current grammar* and comment out each rule, or part of rule, as it is transferred to the *new grammar*, this will enable us to keep track of how much has been done and what remains to be validated.
 
+In contrast, attempting to manage a collaboration where everyone has a go at hacking the *current grammar* at the same time feels like a recipe for chaos.
 
+# Initial experiments
 
+## bnfparser<sup>2</sup>
 
+This [sub-project](../tree/master/src/docker/bnfparser) uses the [bnfparser<sup>2</sup>](http://bnfparser2.sourceforge.net/) BNF parser to test a simple EBNF definition of a query language.
 
+We intend to develop this example further to include a majority of the rules from the *current grammar*.
 
+## Other projects ..
 
+We invite others to suggest alternatives tools and method that we can use to develop the *new grammar*.
 
+We can then present these to the working group, either on the mailing list or at the May [interop meeting in Shanghai](http://ivoa2017shanghai.csp.escience.cn/dct/page/1).
 
-
-
-
-
-
-
+Where possible, contributing working examples deployed in Docker containers that can be run quickly and easily will help us to evaluate the tools without having to struggle with multiple different methods for installing and running them.
 
 # Sources
-* []()
+* [The language of languages](http://matt.might.net/articles/grammars-bnf-ebnf/)
 * [Notations for context-free grammars](http://www.cs.man.ac.uk/~pjj/bnf/bnf.html)
 * [A summary of the ISO EBNF notation](http://www.cl.cam.ac.uk/~mgk25/iso-ebnf.html)
 * [Augmented BNF](https://en.wikipedia.org/wiki/Augmented_Backus–Naur_form)
 * [Extended BNF](https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_form)
-
