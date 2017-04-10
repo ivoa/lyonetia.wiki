@@ -2,9 +2,9 @@
 
 At the October 2016 interop in Trieste the DAL group decided to delay putting the ADQL 2.1 working draft forward for the next stage of review because there were questions about the validity of the BNF definition of the language grammar included in the specification.
 
-In the past, the BNF definition of the language grammar has been treated as a human readable resource that is interpreted manually by people developing ADQL parser implementations.
+In the past, the BNF definition of the language grammar has been treated as a human readable resource that was interpreted manually by people developing ADQL parser implementations.
  
-The October 2016 decision adds a new requirement that the BNF definition of the language grammar in the specification must be machine readable and validated against a set of standard queries.
+The October 2016 decision added a new requirement that the BNF definition of the language grammar needed to be machine readable and had to be validated against a set of standard queries.
 
 At the time of the decision we didn't know the extent of the issues with the existing BNF definition. We knew that it had not been validated, and that based on our own experience of working with it, we did not expect it to be machine readable, or consistent.
 
