@@ -45,17 +45,9 @@ Before we try to re-write the *current grammar* to match a strict definition of 
 
 [Extended BNF](https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_form) is better suited to defining a formal language, such as a programming language or in our case a query language.
 
-There are many different variants of EBNF, and although there is no definitive standard form, the [International Organization for Standardization](https://www.iso.org/) has defined an ISO standard form [https://www.iso.org/standard/26153.html](ISO/IEC 14977:1996) used in part for defining other ISO standards.
+There are many different variants of EBNF, and although there is no definitive standard form, the [International Organization for Standardization](https://www.iso.org/) has defined an ISO standard form [ISO/IEC 14977:1996](https://www.iso.org/standard/26153.html) used in part for defining other ISO standards.
 
-
-
-
-
-
-Advantages over BNF
-
-
-
+#### Advantages over BNF
 
 EBNF includes the following 
 
