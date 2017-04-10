@@ -14,7 +14,53 @@ The following analysis is based on the BNF grammar definition from the ADQL-2.1 
 
 This is the version of the BNF grammar definition that was imported into the *Lyonetia* project on the [15th June 2016](https://github.com/ivoa/lyonetia/commit/0a30d7fa4ee306bf49c0aefbbf50b845918fbe16).
 
-The current 'BNF' is not written in the BNF. 
+For clarity we will use the term *current grammar* to refer to this version of the BNF language definition.
+
+For simplicity, the following discussion is based on the simple definitions and examples given in the Wikipedia entries for [BNF](https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form), [ABNF](https://en.wikipedia.org/wiki/Augmented_Backus–Naur_form) and [EBNF](https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_form).
+
+We acknowledge that more technical and definitive definitions exist for all of these, but for now the Wikipedia entries are enough for our purposes.
+
+If you know of alternative descriptions for any of these terms please add them to this document as additional section or just as links or footnotes. 
+
+## Deviations from BNF
+
+On an initial analysis it is clear that the *current grammar* does not use a standard form of BNF. The following list is not intended to be exhaustive but it does highlight some of the key issues.
+
+* Standard BNF does not support multi-line rules. 
+* String literals should be enclosed in quotes
+* Non-standard syntax for denoting optional elements.
+* Non-standard syntax for denoting repeated elements.
+* Missing declaration of where white space is required.
+* Missing declaration of where optional white space is allowed.
+
+## Alternative forms of BNF 
+
+Before we try to re-write the *current grammar* to match a strict definition of BNF, it is worth looking at some of the BNF variants or extensions that have been developed to make it simpler to use, or to adapt it to a specific application.
+
+### Augmented BNF
+
+[Augmented BNF](https://en.wikipedia.org/wiki/Augmented_Backus–Naur_form), define by [RFC 5234](https://tools.ietf.org/html/rfc5234) is used for defining [IETF](http://ietf.org/) communication protocols. Augmented BNF itself is probably not a good fit for our purpose, however it is included here as a comparison to show how the rules of BNF can be interpreted in a different form.
+
+### Extended BNF
+
+[Extended BNF](https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_form) is better suited to defining a formal language, such as a programming language or in our case a query language.
+
+There are many different variants of EBNF, and although there is no definitive standard form, the [International Organization for Standardization](https://www.iso.org/) has defined an ISO standard form [https://www.iso.org/standard/26153.html](ISO/IEC 14977:1996) used in part for defining other ISO standards.
+
+
+
+
+
+
+Advantages over BNF
+
+
+
+
+EBNF includes the following 
+
+
+EBNF includes mechanisms for enhancements, defining the number of repetitions, excluding alternatives, comments
 
 
 
@@ -23,3 +69,12 @@ The current 'BNF' is not written in the BNF.
 
 
 
+
+
+
+
+
+Sources
+* []()
+* [Notations for context-free grammars](http://www.cs.man.ac.uk/~pjj/bnf/bnf.html)
+* [A summary of the ISO EBNF notation](http://www.cl.cam.ac.uk/~mgk25/iso-ebnf.html)
