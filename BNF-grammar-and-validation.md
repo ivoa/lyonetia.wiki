@@ -49,7 +49,7 @@ There are many different variants of EBNF. However, the [International Organizat
 
 The full text of the standard for ISO 14977 can be [downloaded](http://standards.iso.org/ittf/PubliclyAvailableStandards/s026153_ISO_IEC_14977_1996(E).zip) as part of the standards that are publicly available under [JTC1](http://standards.iso.org/ittf/PubliclyAvailableStandards/index.htm)
 
-#### Advantages over BNF
+### Advantages over BNF
 
 The following features of EBNF may be relevant to our purpose:
 * multi-line rules, using `;` as the terminating character.
