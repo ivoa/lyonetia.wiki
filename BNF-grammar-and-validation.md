@@ -18,13 +18,13 @@ For clarity we will use the term *new grammar* to refer to the new, machine read
 
 For simplicity, the following discussion is based on the simple definitions and examples given in the Wikipedia entries for [BNF](https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form), [ABNF](https://en.wikipedia.org/wiki/Augmented_Backus–Naur_form) and [EBNF](https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_form).
 
-We acknowledge that more technical and definitive definitions exist for all of these, but for now the Wikipedia entries are enough for our purposes.
+We know that more technical and definitive definitions must exist for all of these, but for now the Wikipedia entries are enough for our purposes.
 
 If you know of alternative descriptions for any of these terms please add them to this document as additional section or just as links or footnotes. 
 
 ## Standard BNF
 
-On an initial analysis it is clear that the *current grammar* does not use a standard form of BNF. The following list is not intended to be exhaustive but it does highlight some of the key issues.
+It is clear that the *current grammar* does not use a standard form of BNF. The following list is not intended to be exhaustive, but it does highlight some of the key issues.
 
 * Standard BNF does not support multi-line rules. 
 * String literals should be enclosed in quotes
