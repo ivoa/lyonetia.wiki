@@ -16,6 +16,8 @@ This is the version of the BNF grammar definition that was imported into the *Ly
 
 For clarity we will use the term *current grammar* to refer to this version of the BNF language definition.
 
+For clarity we will use the term *new grammar* to refer to the new, machine readable and verifiable, version of the ADQL grammar that we are attempting to develop.
+
 For simplicity, the following discussion is based on the simple definitions and examples given in the Wikipedia entries for [BNF](https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form), [ABNF](https://en.wikipedia.org/wiki/Augmented_Backus–Naur_form) and [EBNF](https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_form).
 
 We acknowledge that more technical and definitive definitions exist for all of these, but for now the Wikipedia entries are enough for our purposes.
@@ -59,7 +61,33 @@ The following features of EBNF may be relevant to our purpose:
 
 However, it is worth noting that in general it is possible to translate from one form of EBNF into another, and that all forms of EBNF can be translated into BNF.
 
-In which case may be better for us to define our own form of EBNF, that matches our own application, rather than sticking 100% to the ISO 14977 definition.
+In which case may be better for us to define our own form of EBNF, that matches our own application, rather than adopting the ISO 14977 definition completely.
+
+# Next steps
+
+Based on what we have found so far, we can see two main approaches we could take to creating the machine readable *new grammar* for ADQL.
+
+The first approach would be to start with the *current grammar* and attempt to modify it produce a machine readable form that can be validated as an EBNF grammar.
+
+The problem with this method is that it is uncertain whether the *current grammar* is even consistent within itself.
+
+The *current grammar* was developed over a period of time with different people contributing different sections, with no formal method in place for verifying that a rule change did not cause unintended side effects.
+
+The danger of using the *current grammar* as the starting basis for the developing the *new grammar* is that we get tied up in loops trying to untangle unintended contradictions inherent in the *current grammar*.
+
+An alternative approach be to start with a blank spate, and develop the *new grammar* for ADQL from the ground up.
+
+Although this sounds like a lot of work, we can still make use the *current grammar* as a basis for adding rules by taking one rule at a time from the *current grammar* and adding it to the *new grammar*, along with a set of test queries that validates the rule.
+
+The advantage of this approach is that we can ensure that the *new grammar* is **always** machine readable and verifiable from the start.
+
+
+
+
+
+
+
+
 
 
 
