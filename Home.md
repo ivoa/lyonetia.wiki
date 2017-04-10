@@ -47,17 +47,16 @@ Before we try to re-write the *current grammar* to match a strict definition of 
 
 There are many different variants of EBNF, and although there is no definitive standard form, the [International Organization for Standardization](https://www.iso.org/) has defined an ISO standard form [ISO/IEC 14977:1996](https://www.iso.org/standard/26153.html) used in part for defining other ISO standards.
 
+The full text of the standard for ISO 14977 is can be [downloaded](http://standards.iso.org/ittf/PubliclyAvailableStandards/s026153_ISO_IEC_14977_1996(E).zip) as part standards that are publicly available under [JTC1](http://standards.iso.org/ittf/PubliclyAvailableStandards/index.htm)
+
 #### Advantages over BNF
 
-EBNF includes the following 
-
-
-EBNF includes mechanisms for enhancements, defining the number of repetitions, excluding alternatives, comments
-
-
-
-
-
+The following features of EBNF may be relevant to our purpose:
+* Clear syntax for defining multi-line rules.
+* Clear syntax for defining multi-line comments
+* Compact syntax for defining optional elements.
+* Compact syntax for defining repeated elements.
+* Compact syntax for defining the number of repetitions.
 
 
 
@@ -66,7 +65,16 @@ EBNF includes mechanisms for enhancements, defining the number of repetitions, e
 
 
 
-Sources
+
+
+
+
+
+
+# Sources
 * []()
 * [Notations for context-free grammars](http://www.cs.man.ac.uk/~pjj/bnf/bnf.html)
 * [A summary of the ISO EBNF notation](http://www.cl.cam.ac.uk/~mgk25/iso-ebnf.html)
+* [Augmented BNF](https://en.wikipedia.org/wiki/Augmented_Backus–Naur_form)
+* [Extended BNF](https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_form)
+
