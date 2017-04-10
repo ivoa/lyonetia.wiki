@@ -10,9 +10,13 @@ At the time of the decision we didn't know the extent of the issues with the exi
 
 ## The state of the current BNF
 
-The following analysis is based on the BNF grammar definition from the ADQL-2.1 working draft dated [2nd May 2016](http://www.ivoa.net/documents/ADQL/20160502/index.html){:target="_blank"}. 
+The following analysis is based on the BNF grammar definition from the ADQL-2.1 working draft dated [2nd May 2016](http://www.ivoa.net/documents/ADQL/20160502/index.html). 
 
-This is the version of the BNF grammar definition that was imported into the *Lyonetia* project on the [15th June 2016](https://github.com/ivoa/lyonetia/commit/0a30d7fa4ee306bf49c0aefbbf50b845918fbe16){:target="_blank"}.
+This is the version of the BNF grammar definition that was imported into the *Lyonetia* project on the [15th June 2016](https://github.com/ivoa/lyonetia/commit/0a30d7fa4ee306bf49c0aefbbf50b845918fbe16).
+
+The current 'BNF' is not written in the BNF. 
+
+
 
 
 
