@@ -111,3 +111,4 @@ Where possible, contributing working examples deployed in Docker containers that
 * [A summary of the ISO EBNF notation](http://www.cl.cam.ac.uk/~mgk25/iso-ebnf.html)
 * [Augmented BNF](https://en.wikipedia.org/wiki/Augmented_Backus–Naur_form)
 * [Extended BNF](https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_form)
+* [EBNF: A Notation to Describe Syntax](https://www.ics.uci.edu/~pattis/ICS-33/lectures/ebnf.pdf)
