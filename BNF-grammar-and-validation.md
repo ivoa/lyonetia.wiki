@@ -53,7 +53,7 @@ However, it is worth noting that in general it is possible to translate from one
 
 In which case may be better for us to define our own form of EBNF, that matches our own application, rather than adopting the ISO 14977 definition completely.
 
-# Next steps
+## Next steps
 
 Based on what we have found so far, we can see two main approaches we could take to creating the machine readable *new grammar* for ADQL.
 
@@ -81,15 +81,15 @@ If we start with a reference copy of the *current grammar* and comment out each 
 
 In contrast, attempting to manage a collaboration where everyone has a go at hacking the *current grammar* at the same time feels like a recipe for chaos.
 
-# Initial experiments
+## Initial experiments
 
-## bnfparser<sup>2</sup>
+### bnfparser<sup>2</sup>
 
 This [sub-project](../tree/master/src/docker/bnfparser) uses the [bnfparser<sup>2</sup>](http://bnfparser2.sourceforge.net/) BNF parser to test a simple EBNF definition of a query language.
 
 We intend to develop this example further to include a majority of the rules from the *current grammar*.
 
-## Other projects ..
+### Other projects ..
 
 We invite others to suggest alternatives tools and method that we can use to develop the *new grammar*.
 
@@ -97,7 +97,7 @@ We can then present these to the working group, either on the mailing list or at
 
 Where possible, contributing working examples deployed in Docker containers that can be run quickly and easily will help us to evaluate the tools without having to struggle with multiple different methods for installing and running them.
 
-# Sources
+## Sources
 * [The language of languages](http://matt.might.net/articles/grammars-bnf-ebnf/)
 * [Notations for context-free grammars](http://www.cs.man.ac.uk/~pjj/bnf/bnf.html)
 * [A summary of the ISO EBNF notation](http://www.cl.cam.ac.uk/~mgk25/iso-ebnf.html)
