@@ -104,3 +104,8 @@ Where possible, contributing working examples deployed in Docker containers that
 * [Augmented BNF](https://en.wikipedia.org/wiki/Augmented_Backus–Naur_form)
 * [Extended BNF](https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_form)
 * [EBNF: A Notation to Describe Syntax](https://www.ics.uci.edu/~pattis/ICS-33/lectures/ebnf.pdf)
+* [BNF and EBNF: What are they and how do they work?](http://www.garshol.priv.no/download/text/bnf.html)
+* [What is BNF notation?](http://cui.unige.ch/db-research/Enseignement/analyseinfo/AboutBNF.html)
+
+
+
