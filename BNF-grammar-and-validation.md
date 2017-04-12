@@ -1,4 +1,4 @@
-## The current BNF
+## The ADQL grammar
 
 The following analysis is based on the BNF grammar definition from the ADQL-2.1 working draft dated [2nd May 2016](http://www.ivoa.net/documents/ADQL/20160502/index.html). 
 
