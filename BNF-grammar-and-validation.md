@@ -1,6 +1,6 @@
 At the [October 2016 interop in Trieste](http://www.adass2016.inaf.it/index.php/13-ivoa-interop) the DAL group decided to [delay putting the ADQL 2.1 working draft forward for the next stage of review](http://wiki.ivoa.net/internal/IVOA/InteropOct2016DAL/adql-20161022-002.pdf#5) because there were questions about the validity of the [Backus–Naur form](https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form) (BNF) definition of the language grammar included in the specification.
 
-In the past, the BNF definition of the language grammar has been treated as a human readable resource that was interpreted manually by people developing ADQL parser implementations.
+Prior to this, the BNF definition of the language grammar has been treated as a human readable resource that was interpreted manually by people developing ADQL parser implementations.
  
 The October 2016 decision added a new requirement that the BNF definition of the language grammar needed to be machine readable and had to be validated against a set of standard queries.
 
