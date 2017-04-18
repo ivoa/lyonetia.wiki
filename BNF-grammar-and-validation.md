@@ -95,8 +95,6 @@ We invite others to suggest alternatives tools and method that we can use to dev
 
 We can then present these to the working group, either on the mailing list or at the May [interop meeting in Shanghai](http://ivoa2017shanghai.csp.escience.cn/dct/page/1).
 
-Where possible, contributing working examples deployed in Docker containers that can be run quickly and easily will help us to evaluate the tools without having to struggle with multiple different methods for installing and running them.
-
 ## Sources
 * [The language of languages](http://matt.might.net/articles/grammars-bnf-ebnf/)
 * [Notations for context-free grammars](http://www.cs.man.ac.uk/~pjj/bnf/bnf.html)
